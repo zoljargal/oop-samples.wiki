@@ -12,6 +12,7 @@ Eclipse программ нь хөгжүүлэлтийн орчин болон �
      http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/oxygen3
 
 Татаж авсан файлыг дараах коммандаар задлана. 
+
      $tar xzvf eclipse-cpp-oxygen-3-linux-gtk-x86_64.tar.gz
 
 
