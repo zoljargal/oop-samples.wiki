@@ -94,8 +94,13 @@ int main(){
     cout<<s.get_gpa();
 }
 ```
+Дээрх кодыг дараах коммандаар компайлдана:
 
+    $g++ -o main_programm student.obj main.cpp
+ 
+Ажиллуулахдаа:
 
-
-
+    $./main_programm
+    $Дорж
+    $3.5
 
