@@ -11,6 +11,24 @@ C/C++ эх кодыг Gedit програм ашиглан бичиж болно.
 
 Эх кодоо бичээд ямар нэг хавтасд хадгална. Жишээ нь /home/zoloo/Desktop фолдерт hello.cpp файлыг хадгалсан гэж үзье.
 
+### Компайлер суулгах
+GNU C++ компайлар компьютер дээр суусан эсэхийг шалгахдаа терминал дээр 
+
+	g++ --version 
+
+гэж бичих ба доорхтой төстэй мэдээлэл терминал дээр гарч байвал суусан байна гэсэн үг юм. 
+
+	g++ (Ubuntu 5.4.0-6ubuntu1~16.04.4) 5.4.0 20160609
+	Copyright (C) 2015 Free Software Foundation, Inc.
+	This is free software; see the source for copying conditions.  There is NO
+	warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+
+Хэрэв компайлер суугаагүй бол терминал дээр доорх командыг бичиж суулгана.
+
+	sudo apt-get install -y build-essential
+
+
 ### Компайл хийх
 
 Эх кодоос ажилладаг програм үүсгэхдээ GNU C++ компайларыг ашиглах ба g++ командаар компайларыг дуудаж ажиллуулна. 
@@ -47,22 +65,10 @@ C/C++ эх кодыг Gedit програм ашиглан бичиж болно.
 
 байна.
 
-### Компайлер суулгах
-GNU C++ компайлар компьютер дээр суусан эсэхийг шалгахдаа терминал дээр 
+### Олон файл зэрэг компайлдах
 
-	g++ --version 
+Томоохон программ бичихэд кодыг зөв зохион байгуулалттай, уншууртай болгох үүднээс хэд хэдэн файлд хуваан бичиж болдог бөгөө тусд тусад нь бичсэн кодуудыг нэгтгэж компайлдахдаа дараах коммандыг ашиглана. 
 
-гэж бичих ба доорхтой төстэй мэдээлэл терминал дээр гарч байвал суусан байна гэсэн үг юм. 
+        $g++ -o <program_name> source1.cpp source2.cpp source3.cpp
 
-	g++ (Ubuntu 5.4.0-6ubuntu1~16.04.4) 5.4.0 20160609
-	Copyright (C) 2015 Free Software Foundation, Inc.
-	This is free software; see the source for copying conditions.  There is NO
-	warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
-
-
-Хэрэв компайлер суугаагүй бол терминал дээр доорх командыг бичиж суулгана.
-
-	sudo apt-get install -y build-essential
-
-
-
+Энд _source1.cpp_, _source2.cpp_, _source3.cpp_ зэргийн оронд **_cpp_** өргөтгөлтэй эх код байна. 
